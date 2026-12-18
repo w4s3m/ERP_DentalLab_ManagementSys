@@ -1,0 +1,12 @@
+C:\Users\asus\Desktop\clsEventLog\bin\Debug\net8.0\clsEventLog.deps.json
+C:\Users\asus\Desktop\clsEventLog\bin\Debug\net8.0\clsEventLog.dll
+C:\Users\asus\Desktop\clsEventLog\bin\Debug\net8.0\clsEventLog.pdb
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\clsEventLog.csproj.AssemblyReference.cache
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\clsEventLog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\clsEventLog.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\clsEventLog.AssemblyInfo.cs
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\clsEventLog.csproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\clsEventLog.dll
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\refint\clsEventLog.dll
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\clsEventLog.pdb
+C:\Users\asus\Desktop\clsEventLog\obj\Debug\net8.0\ref\clsEventLog.dll

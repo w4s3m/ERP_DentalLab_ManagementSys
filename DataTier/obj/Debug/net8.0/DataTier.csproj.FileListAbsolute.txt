@@ -1,0 +1,15 @@
+C:\Users\asus\Desktop\DataTier\bin\Debug\net8.0\DataTier.deps.json
+C:\Users\asus\Desktop\DataTier\bin\Debug\net8.0\DataTier.dll
+C:\Users\asus\Desktop\DataTier\bin\Debug\net8.0\DataTier.pdb
+C:\Users\asus\Desktop\DataTier\bin\Debug\net8.0\clsEventLog.dll
+C:\Users\asus\Desktop\DataTier\bin\Debug\net8.0\clsEventLog.pdb
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.csproj.AssemblyReference.cache
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.AssemblyInfo.cs
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.csproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.csproj.Up2Date
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.dll
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\refint\DataTier.dll
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\DataTier.pdb
+C:\Users\asus\Desktop\DataTier\obj\Debug\net8.0\ref\DataTier.dll

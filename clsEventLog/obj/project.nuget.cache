@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "NDvRoBdB71Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\asus\\Desktop\\clsEventLog\\clsEventLog.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\asus\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.12\\system.diagnostics.eventlog.10.0.12.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.security.principal.windows\\5.0.0\\system.security.principal.windows.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

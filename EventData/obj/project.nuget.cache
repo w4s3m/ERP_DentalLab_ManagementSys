@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "Nnb3YA7Kbkw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\asus\\Desktop\\Dentallllll\\EventData\\EventData.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\asus\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.13\\system.diagnostics.eventlog.10.0.13.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.resources.extensions\\4.6.0\\system.resources.extensions.4.6.0.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.32\\microsoft.windowsdesktop.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.32\\microsoft.netcore.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.32\\microsoft.aspnetcore.app.ref.8.0.32.nupkg.sha512"
+  ],
+  "logs": []
+}

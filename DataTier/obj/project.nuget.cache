@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "AlrflYRejbk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\asus\\Desktop\\Dentallllll\\DataTier\\DataTier.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\asus\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.13\\microsoft.bcl.cryptography.10.0.13.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.buffers\\4.6.1\\system.buffers.4.6.1.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.13\\system.configuration.configurationmanager.10.0.13.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.13\\system.diagnostics.eventlog.10.0.13.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.formats.asn1\\10.0.13\\system.formats.asn1.10.0.13.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.numerics.vectors\\4.6.1\\system.numerics.vectors.4.6.1.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.resources.extensions\\4.6.0\\system.resources.extensions.4.6.0.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.13\\system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.security.principal.windows\\5.0.0\\system.security.principal.windows.5.0.0.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.valuetuple\\4.6.2\\system.valuetuple.4.6.2.nupkg.sha512"
+  ],
+  "logs": []
+}

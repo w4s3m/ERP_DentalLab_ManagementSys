@@ -1,0 +1,17 @@
+C:\Users\asus\Desktop\BusinessTier\bin\Debug\net8.0\BusinessTier.deps.json
+C:\Users\asus\Desktop\BusinessTier\bin\Debug\net8.0\BusinessTier.dll
+C:\Users\asus\Desktop\BusinessTier\bin\Debug\net8.0\BusinessTier.pdb
+C:\Users\asus\Desktop\BusinessTier\bin\Debug\net8.0\clsEventLog.dll
+C:\Users\asus\Desktop\BusinessTier\bin\Debug\net8.0\DataTier.dll
+C:\Users\asus\Desktop\BusinessTier\bin\Debug\net8.0\DataTier.pdb
+C:\Users\asus\Desktop\BusinessTier\bin\Debug\net8.0\clsEventLog.pdb
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\BusinessTier.csproj.AssemblyReference.cache
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\BusinessTier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\BusinessTier.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\BusinessTier.AssemblyInfo.cs
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\BusinessTier.csproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\Business.CF829E41.Up2Date
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\BusinessTier.dll
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\refint\BusinessTier.dll
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\BusinessTier.pdb
+C:\Users\asus\Desktop\BusinessTier\obj\Debug\net8.0\ref\BusinessTier.dll

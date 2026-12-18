@@ -1,0 +1,12 @@
+C:\Users\asus\Desktop\Dentallllll\EventData\bin\Debug\net8.0\EventData.deps.json
+C:\Users\asus\Desktop\Dentallllll\EventData\bin\Debug\net8.0\EventData.dll
+C:\Users\asus\Desktop\Dentallllll\EventData\bin\Debug\net8.0\EventData.pdb
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\EventData.csproj.AssemblyReference.cache
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\EventData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\EventData.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\EventData.AssemblyInfo.cs
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\EventData.csproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\EventData.dll
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\refint\EventData.dll
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\EventData.pdb
+C:\Users\asus\Desktop\Dentallllll\EventData\obj\Debug\net8.0\ref\EventData.dll
